@@ -5,20 +5,20 @@ lexer部にはトークンに正規表現を結びつけて記述することに
 ### 例 四則演算の字句解析器を記述する
 
     <lexer> mylexer{
-        mul = _"\*"_;
-        div = _"/"_;
-        add = _"\+"_;
-        sub = _"\-"_;
-        l_paren = _"\("_;
-        r_paren = _"\)"_;
-        semicolon = _";"_;
-        recover = _"recover"_;
+        mul = "\*";
+        div = "/";
+        add = "\+";
+        sub = "\-";
+        l_paren = "\(";
+        r_paren = "\)";
+        semicolon = ";";
+        recover = "recover";
 
         [make_id]
-        id = _"[0-9]+"_;
+        id = "[0-9]+";
 
         [drop]
-        space = _" +"_;
+        space = " +";
     }
 
 まずはじめに`<lexer>`ヘッダーです。クラス名の直前に記述します。これはこれから記述するブロックが字句解析器の宣言だということを示す宣言です。省略はできません。  
