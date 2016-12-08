@@ -2,11 +2,6 @@ lxqは字句解析器及び構文解析器を宣言的に記述、自動生成�
 処理できる構文クラスはLALR(1)です。  
 C++の場合、出力されたヘッダファイルをincludeし必要なセマンティックアクションを包含したクラスを渡すだけでポータビリティに字句解析器と構文解析器を利用できます。  
 
-### Binary
-Windows用のバイナリです。  
-動作中の文字コードを変えたかったり、Windowsでない人は別途lxqをbuildしてください。  
-[Download (Win8.1 or later, x86)](https://github.com/marionette-of-u/lxq/raw/master/bin/win8.1_x86/lxq.exe)
-
 ### 基本的な使用方法
 [[コマンドライン|コマンドライン]]
 
